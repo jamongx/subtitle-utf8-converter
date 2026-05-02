@@ -1,0 +1,30 @@
+# Personal configuration with private paths
+.env
+
+# Claude Code project state (user-specific)
+.claude/
+
+# Backup files created during conversion
+*.bak
+
+# Generated reports — may contain identifiable filenames of copyrighted works
+result_*.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
